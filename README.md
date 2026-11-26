@@ -77,3 +77,14 @@ Next follow the on-screen instructions, which basically go as follows:
  - Type `poweroff` at the command prompt
 
 You should finally have a freshly minted, copyright-free Xbox hard disk image!
+
+<!-- station-x-repository-guide:start -->
+
+## Guía de esta copia
+
+### Contenido
+[Dockerfile](./Dockerfile) describe el proceso de construcción. [xboxdash](./xboxdash) contiene los componentes de la imagen de esta revisión. El README original documenta la imagen y la forma de obtenerla.
+### Preparación y verificación
+Usa Docker en un directorio de trabajo con espacio suficiente. Sigue las instrucciones originales de construcción y verifica la imagen generada con una máquina xemu de prueba. Conserva las imágenes personalizadas por separado.
+
+<!-- station-x-repository-guide:end -->
